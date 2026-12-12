@@ -3,13 +3,18 @@ I'm a Full-Stack Web developer who enjoys building real-world applications.<br><
 
 # About Me:
 ## 🛠 Skills
-- HTML & CSS
+- HTML5
+- CSS3
 - JavaScript
 - Node.js
 - Express.js
 - PostgreSQL
-- React
+- React.js
 - Next.js
+- Linux
+- Vercel
+- NumPy
+- Pandas
 
 ## 🎯 Goals<br>
 - Buid useful Websites
@@ -22,6 +27,8 @@ Thanks for visiting my profile!
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@phantechofficial?si=5ABhcB1XxdrOIwOH) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vihanmali275@gmail.com) 
 
 # 💻 Tech Stack:
+
+![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
 
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
