@@ -15,6 +15,7 @@ I'm a Full-Stack Web developer who enjoys building real-world applications.<br><
 - Vercel
 - NumPy
 - Pandas
+- Python
 
 ## 🎯 Goals<br>
 - Buid useful Websites
@@ -29,6 +30,8 @@ Thanks for visiting my profile!
 # 💻 Tech Stack:
 
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
