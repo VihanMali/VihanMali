@@ -53,12 +53,12 @@ Thanks for visiting my profile!
 
 <h1>Projects</h1>
 <h2>NeuronIX</h2>
-[![Live Demo](https://shields.io)](https://neuronix-roan.vercel.app/)
-[![Source Code](https://shields.io)](https://github.com/VihanMali/neuron.ix)
+Live Site: https://neuronix-roan.vercel.app/
+GitHub: https://github.com/VihanMali/neuron.ix
 <br>
 <h2>The VeryFact</h2>
-[![Live Demo](https://shields.io)](https://the-very-fact.vercel.app/)
-[![Source Code](https://shields.io)](https://github.com/VihanMali/The-VeryFact)
+Live Site: https://the-very-fact.vercel.app/
+GitHub: https://github.com/VihanMali/The-VeryFact
 
 ---
 [![](https://visitcount.itsvg.in/api?id=VihanMali&icon=0&color=0)](https://visitcount.itsvg.in)
