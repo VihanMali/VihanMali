@@ -1,5 +1,5 @@
 # 💫 Hi, I'm Vihan
-I'm a Full-Stack Web developer who enjoys building real-world applications.<br><br>
+I'm a Full-Stack Web Developer Based in India.<br><br>
 
 # About Me:
 ## 🛠 Skills
@@ -17,10 +17,6 @@ I'm a Full-Stack Web developer who enjoys building real-world applications.<br><
 - Pandas
 - Python
 
-## 🎯 Goals<br>
-- Buid useful Websites
-- Improve daily as a developer 
-- Enter freelancing
 
 Thanks for visiting my profile!
 
@@ -54,6 +50,15 @@ Thanks for visiting my profile!
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
 </div>
+
+<h1>Projects</h1>
+<h2>NeuronIX</h2>
+[![Live Demo](https://shields.io)](https://neuronix-roan.vercel.app/)
+[![Source Code](https://shields.io)](https://github.com/VihanMali/neuron.ix)
+<br>
+<h2>The VeryFact</h2>
+[![Live Demo](https://shields.io)](https://the-very-fact.vercel.app/)
+[![Source Code](https://shields.io)](https://github.com/VihanMali/The-VeryFact)
 
 ---
 [![](https://visitcount.itsvg.in/api?id=VihanMali&icon=0&color=0)](https://visitcount.itsvg.in)
