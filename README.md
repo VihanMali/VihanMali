@@ -53,11 +53,11 @@ Thanks for visiting my profile!
 
 <h1>Projects</h1>
 <h2>NeuronIX</h2>
-Live Site: https://neuronix-roan.vercel.app/
+Live Site: https://neuronix-roan.vercel.app/ <br>
 GitHub: https://github.com/VihanMali/neuron.ix
 <br>
 <h2>The VeryFact</h2>
-Live Site: https://the-very-fact.vercel.app/
+Live Site: https://the-very-fact.vercel.app/ <br>
 GitHub: https://github.com/VihanMali/The-VeryFact
 
 ---
